@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api/*": {
+      "supportsCancellation": true,
+      "maxDuration": 30
+    }
+  }
+}
